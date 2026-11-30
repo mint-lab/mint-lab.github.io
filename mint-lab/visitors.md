@@ -17,7 +17,7 @@ permalink: /visitors/
   * Undergraduate Student (2022-Summer)
   * Contribution: Visual Parking Lot Mapping
   * E-mail: <qowngus33@gmail.com>
-* **San Kang** [[Blog]](https://blog.naver.com/ks610126)
+* **San Kang**
   * Undergraduate Student (2022-Summer)
   * Contribution: Visual Parking Lot Mapping
   * E-mail: <ks610126@gmail.com>
